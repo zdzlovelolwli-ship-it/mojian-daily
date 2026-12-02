@@ -1,0 +1,14 @@
+{
+  "name": "墨见 · 每日资讯与阅读推荐",
+  "short_name": "墨见",
+  "description": "每天 5 条精选新闻 + 1 本好书推荐 + 1 首白居易的诗",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#8b5e3c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

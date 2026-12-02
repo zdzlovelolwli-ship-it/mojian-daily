@@ -1,0 +1,85 @@
+:root{
+  --bg:#f7f6f2; --card:#ffffff; --ink:#2b2b2b; --ink-soft:#6b6b6b;
+  --accent:#8b5e3c; --accent-soft:#f0e6da; --line:#e8e3da; --gold:#b98a2f;
+  --radius:14px; --shadow:0 2px 14px rgba(60,45,30,.07);
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"PingFang SC","Microsoft YaHei","Helvetica Neue",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.container{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* 头部 */
+.site-header{position:sticky;top:0;z-index:10;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--accent)}
+.logo-sub{font-family:var(--sans);font-size:11px;color:var(--ink-soft);margin-left:8px;font-weight:400;letter-spacing:.12em}
+.nav{display:flex;gap:22px;font-size:14px;color:var(--ink-soft)}
+.nav a:hover{color:var(--accent)}
+
+/* Hero */
+.hero{text-align:center;padding:48px 0 12px}
+.hero h1{font-family:var(--serif);font-size:34px;letter-spacing:.05em}
+.hero-meta{color:var(--ink-soft);font-size:13px;margin-top:10px}
+
+/* Section */
+.section{padding:34px 0}
+.section-title{font-family:var(--serif);font-size:22px;border-left:4px solid var(--accent);padding-left:12px;margin-bottom:18px}
+.section-sub{font-family:var(--sans);font-size:12px;font-weight:400;color:var(--ink-soft);margin-left:10px}
+
+/* 新闻卡片 */
+.news-list{display:grid;gap:14px}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:flex-start}
+.news-index{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700}
+.news-body h3{font-size:16px;margin-bottom:6px}
+.news-body h3 a:hover{color:var(--accent)}
+.news-summary{font-size:14px;color:var(--ink-soft)}
+.news-tags{margin-top:8px;font-size:12px;color:var(--ink-soft);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tag{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px}
+.fav-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:12px;cursor:pointer;color:var(--ink-soft)}
+.fav-btn.on{border-color:var(--gold);color:var(--gold)}
+
+/* 好书卡片 */
+.book-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;display:flex;gap:26px}
+.book-cover{flex:0 0 170px}
+.book-cover svg,.book-cover img{width:170px;height:238px;border-radius:8px;box-shadow:0 6px 18px rgba(60,45,30,.18)}
+.book-info h3{font-family:var(--serif);font-size:24px;margin-bottom:6px}
+.book-author{color:var(--accent);font-size:14px;margin-bottom:14px}
+.book-block{margin-bottom:12px;font-size:14px}
+.book-block b{font-family:var(--serif);color:var(--ink)}
+.book-block p{color:var(--ink-soft);margin-top:4px}
+.book-reason{background:var(--accent-soft);border-radius:10px;padding:12px 14px;font-size:14px}
+.book-actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:999px;padding:7px 20px;font-size:13px;border:1px solid var(--accent);color:var(--accent);cursor:pointer;background:none}
+.btn.solid{background:var(--accent);color:#fff}
+
+/* 往期 */
+.archive-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.archive-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s}
+.archive-item:hover{transform:translateY(-2px);border-color:var(--accent)}
+.archive-item .d{font-family:var(--serif);font-size:16px;font-weight:700}
+.archive-item .t{font-size:12px;color:var(--ink-soft);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.archive-item.today{border-color:var(--gold)}
+
+/* 收藏 */
+.fav-list{display:grid;gap:12px}
+.fav-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.fav-item .ft{font-size:14px}
+.fav-item .fm{font-size:12px;color:var(--ink-soft)}
+.fav-remove{background:none;border:none;color:#c0574f;cursor:pointer;font-size:12px}
+
+/* 页脚 */
+.site-footer{border-top:1px solid var(--line);margin-top:30px;padding:26px 0;color:var(--ink-soft);font-size:12px;text-align:center}
+
+.skeleton{color:var(--ink-soft);padding:20px;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+.date-banner{display:flex;align-items:center;gap:12px;margin:10px 0 0}
+.date-banner button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 12px;cursor:pointer;font-size:13px;color:var(--accent)}
+
+@media (max-width:640px){
+  .nav{gap:14px;font-size:13px}
+  .hero h1{font-size:26px}
+  .book-card{flex-direction:column;align-items:center;text-align:left}
+  .book-cover{flex:none}
+  .news-item{padding:14px 16px}
+}
